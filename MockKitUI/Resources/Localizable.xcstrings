@@ -260,16 +260,10 @@
             "value" : "%@ не може зв'язатися з помпою-симулятором з %@."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ không thể liên lạc với Pump mô phỏng kể từ %@.\n\nKhông có kết nối, ứng dụng sẽ không thể tiếp tục gửi lệnh bơm insulin hoặc hiển thị chính xác, kịp thời thông tin về lượng insulin đang hoạt động hoặc đang được tiêm."
-          }
-        },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "%@ has been unable to communicate with the Simulator Pump since %@.\n\nWithout communication, the app cannot continue to send commands for insulin delivery or display accurate, recent information about your active insulin or the insulin being delivered."
+            "state" : "translated",
+            "value" : "%@ 自 %@以来，该应用一直无法与模拟器泵建立通信。\n\n如果无法通信，该应用将无法继续发送胰岛素输送指令，也无法显示有关您当前活性胰岛素或正在输送的胰岛素的准确、最新信息。"
           }
         }
       }
@@ -788,33 +782,9 @@
             "value" : "2"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "2"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "2"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "2"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "2"
-          }
-        },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "2"
           }
         }
@@ -924,33 +894,9 @@
             "value" : "5"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "5"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "5"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "5"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "5"
-          }
-        },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "5"
           }
         }
@@ -1060,33 +1006,9 @@
             "value" : "50+"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "50+"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "50+"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "50+"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "50+"
-          }
-        },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "50+"
           }
         }
@@ -1215,16 +1137,10 @@
             "value" : "Для продовження використання програми %1$@ рекомендується оновити програмне забезпечення. \nПерейдіть до %2$@ Налаштування > Оновлення програмного забезпечення, щоб встановити останню версію."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Khuyến nghị cập nhật phần mềm để tiếp tục sử dụng ứng dụng %1$@.\n\nVào Cài đặt %2$@ > Cập nhật phần mềm để cài đặt phiên bản mới nhất."
-          }
-        },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "A software update is recommended to continue using the %1$@ app.\n\nGo to %2$@ Settings > Software Update to install the latest version."
+            "state" : "translated",
+            "value" : "建议进行软件更新，以继续使用本 %1$@App。\n前往%2$@ 设置 > 软件更新 安装最新版本。"
           }
         }
       }
@@ -1860,8 +1776,8 @@
         },
         "ro" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "CGM Settings"
+            "state" : "translated",
+            "value" : "Setări senzor de glicemie"
           }
         },
         "ru" : {
@@ -1997,7 +1913,7 @@
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Simulator CGM"
+            "value" : "Simulator senzor de glicemie"
           }
         },
         "ru" : {
@@ -2166,16 +2082,10 @@
             "value" : "Очистити дату сповіщення перевірки останньої версії"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Xóa ngày cảnh báo lần kiểm tra phiên bản gần nhất"
-          }
-        },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Clear Last Version Check Alert Date"
+            "state" : "translated",
+            "value" : "清除上一次版本检查提醒日期"
           }
         }
       }
@@ -2302,16 +2212,10 @@
             "value" : "Відновлення зв'язку"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Khôi phục kết nối"
-          }
-        },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Comms Recovery"
+            "state" : "translated",
+            "value" : "通信恢复"
           }
         }
       }
@@ -2770,36 +2674,6 @@
             "value" : "Готово"
           }
         },
-        "sk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hotovo"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Klar"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tamam"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Готово"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Xong"
-          }
-        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3162,34 +3036,10 @@
             "value" : "Odhadovaná hodnota"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Uppskattad läsning"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Estimated Reading"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Орієнтовне значення"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Giá trị ước tính"
-          }
-        },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Estimated Reading"
+            "state" : "translated",
+            "value" : "预估读数"
           }
         }
       }
@@ -3543,7 +3393,7 @@
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Obțineți ajutor cu senzorul dumneavoastră CGM"
+            "value" : "Obțineți ajutor cu senzorul dumneavoastră de glicemie"
           }
         },
         "ru" : {
@@ -3694,34 +3544,10 @@
             "value" : "Ziskať pomoc s vašou pumpou"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Få hjälp med din pump"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Get help with your pump"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Отримайте допомогу з вашою помпою"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Trợ giúp với Pump của bạn"
-          }
-        },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Get help with your pump"
+            "state" : "translated",
+            "value" : "获取泵相关帮助"
           }
         }
       }
@@ -3985,16 +3811,10 @@
             "value" : "Як симулятор повинен реагувати на перевірку версії?"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Trình mô phỏng nên phản hồi thế nào khi kiểm tra phiên bản?"
-          }
-        },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "How should the simulator respond to a version check?"
+            "state" : "translated",
+            "value" : "模拟器应如何响应版本检查？"
           }
         }
       }
@@ -4095,36 +3915,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Подача инсулина приостановлена"
-          }
-        },
-        "sk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Inzulín\nPozastavený"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Insulin\nAvstängd"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "İnsülin\nAskıya Alındı"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Інсулін\nПризупинено"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Insulin\n Đã tạm ngưng"
           }
         },
         "zh-Hans" : {
@@ -4252,18 +4042,6 @@
             "value" : "İnsülin Tipi"
           }
         },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Тип Інсуліну"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Loại Insulin"
-          }
-        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4376,34 +4154,10 @@
             "value" : "Zostávajúci inzulín%@"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Insulin%@kvar"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Insulin%@Remaining"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Залишок %@ Інсуліну"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Insulin%@Còn lại"
-          }
-        },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Insulin%@Remaining"
+            "state" : "translated",
+            "value" : "胰岛素%@余量"
           }
         }
       }
@@ -4778,16 +4532,10 @@
             "value" : "Перевірка пробної версії %@"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kiểm tra phiên bản mô phỏng %@"
-          }
-        },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Mock Version Check %@"
+            "state" : "translated",
+            "value" : "模拟版本校验 %@"
           }
         }
       }
@@ -4890,40 +4638,10 @@
             "value" : "Нет подачи"
           }
         },
-        "sk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Žiadne podávanie"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ingen\nleverans"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "İletim\nYok"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Без\nПодачі"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Không\n Tiêm"
-          }
-        },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No\nDelivery"
+            "state" : "translated",
+            "value" : "No\n输注"
           }
         }
       }
@@ -5305,34 +5023,10 @@
             "value" : "Platnosť pumpy skončí o "
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pump går ut om "
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Pump expires in "
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Помпа закінчується через"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pump hết hạn trong "
-          }
-        },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Pump expires in "
+            "state" : "translated",
+            "value" : "泵将过期于 "
           }
         }
       }
@@ -5460,16 +5154,10 @@
             "value" : "Симулятор відновлення"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Khôi phục trình mô phỏng"
-          }
-        },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Recover Simulator"
+            "state" : "translated",
+            "value" : "恢复模拟器"
           }
         }
       }
@@ -5578,34 +5266,10 @@
             "value" : "Vymeniť pumpu"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Byt Pump"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Replace Pump"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Замінити помпу"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Thay Pump"
-          }
-        },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Replace Pump"
+            "state" : "translated",
+            "value" : "更换泵"
           }
         }
       }
@@ -5714,34 +5378,10 @@
             "value" : "Naplánovaný%@bazál"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Schemalagd%@basal"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Scheduled%@Basal"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Запланована%@Базальна швидкість"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Liều nền%@đã lên lịch"
-          }
-        },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Scheduled%@Basal"
+            "state" : "translated",
+            "value" : "预设%@基础率"
           }
         }
       }
@@ -5962,34 +5602,10 @@
             "value" : "Nastavenia simulátora"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Simulatorinställningar"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Simulator Settings"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Налаштування симулятора"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cài đặt mô phỏng"
-          }
-        },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Simulator Settings"
+            "state" : "translated",
+            "value" : "模拟器设置"
           }
         }
       }
@@ -6117,16 +5733,10 @@
             "value" : "Джерело"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nguồn"
-          }
-        },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Source"
+            "state" : "translated",
+            "value" : "来源"
           }
         }
       }
@@ -6235,34 +5845,10 @@
             "value" : "Zastaviť senzor"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Stoppa Sensor"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Stop Sensor"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Зупинити сенсор"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dừng cảm biến"
-          }
-        },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Stop Sensor"
+            "state" : "translated",
+            "value" : "停止传感器"
           }
         }
       }
@@ -6366,40 +5952,10 @@
             "value" : "Приостановлено в"
           }
         },
-        "sk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pozastavené o"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pausad kl."
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Askıya Alındı"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Призупинено у"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tạm ngưng tại"
-          }
-        },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Suspended At"
+            "state" : "translated",
+            "value" : "暂停于"
           }
         }
       }
@@ -6508,34 +6064,10 @@
             "value" : "Dočasný%@bazál"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Temporär%@basal"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Temporary%@Basal"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Тимчасова%@Базальна Швидкість"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Temporary%@Basal"
-          }
-        },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Temporary%@Basal"
+            "state" : "translated",
+            "value" : "临时%@基础率"
           }
         }
       }
@@ -6799,16 +6331,10 @@
             "value" : "Відповідь на перевірку версії"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Phản hồi kiểm tra phiên bản"
-          }
-        },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Version Check Response"
+            "state" : "translated",
+            "value" : "版本检查响应"
           }
         }
       }
@@ -6929,34 +6455,10 @@
             "value" : "aktualizácia verzie: %1$@ \nbundleIdentifier: %2$@ \naktuálna verzia: %3$@"
           }
         },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "versionUpdate: %1$@\n\nbundleIdentifier: %2$@\n\ncurrentVersion: %3$@"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "versionUpdate: %1$@\n\nbundleIdentifier: %2$@\n\ncurrentVersion: %3$@"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Оновлення версії: %1$@\n\nІдентифікатор пакета: %2$@\n\nПоточна версія: %3$@"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "cập nhật phiên bản: %1$@\n\nMã gói (bundleIdentifier): %2$@\n\nPhiên bản hiện tại: %3$@"
-          }
-        },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "versionUpdate: %1$@\n\nbundleIdentifier: %2$@\n\ncurrentVersion: %3$@"
+            "state" : "translated",
+            "value" : "版本更新：%1$@\nbundleIdentifier: %2$@\n当前版本：%3$@"
           }
         }
       }
@@ -7084,16 +6586,10 @@
             "value" : "Ваша програма %1$@ застаріла. Вона продовжуватиме працювати, але ми рекомендуємо оновити її до останньої версії.\n\nПерейдіть до розділу %2$@ Налаштування > Оновлення програмного забезпечення, щоб завершити."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ứng dụng %1$@ của bạn đã lỗi thời. Ứng dụng vẫn sẽ hoạt động, nhưng chúng tôi khuyến nghị cập nhật lên phiên bản mới nhất.\n\nVào Cài đặt %2$@ > Cập nhật phần mềm để hoàn tất."
-          }
-        },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Your %1$@ app is out of date. It will continue to work, but we recommend updating to the latest version.\n\nGo to %2$@ Settings > Software Update to complete."
+            "state" : "translated",
+            "value" : "您的 %1$@ 应用程序已过时。虽然它仍可正常使用，但我们建议您更新至最新版本。\n\n请前往 %2$@ ，进入“设置” > “软件更新”以完成更新。"
           }
         }
       }

@@ -1561,6 +1561,12 @@
             "value" : "%@U"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@E"
+          }
+        },
         "nb-NO" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2520,6 +2526,12 @@
             "value" : "%1$@ unità rimanenti alle ore %2$@"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@enheter igjen kl. %2$@"
+          }
+        },
         "nb-NO" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2595,7 +2607,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ units remaining at %2$@"
+            "value" : "%1$@ 剩余单元 %2$@"
           }
         }
       }
@@ -5058,7 +5070,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "添加碳水"
+            "value" : "添加碳水摄入"
           }
         }
       }
@@ -7253,7 +7265,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "如果吃大餐请选择比较长的吸收时间，或者是以脂肪和蛋白为主的食物。该设置仅为算法的一般原则，具体请根据自身情况调整"
+            "value" : "对于分量较大的餐食，或含有脂肪和蛋白质的餐食，请选择较长的吸收时间。这仅作为算法的参考，无需完全精确。"
           }
         }
       }
@@ -8569,6 +8581,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Continua"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fortsett"
           }
         },
         "nb-NO" : {
@@ -10489,6 +10507,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Fine"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ferdig"
           }
         },
         "nb-NO" : {
@@ -14912,7 +14936,7 @@
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dacă aceste setări vi se par potrivite, atingeți Salvare setări pentru a continua."
+            "value" : "Dacă aceste setări vi se par potrivite, atingeți Salvați setările pentru a continua."
           }
         },
         "ru" : {
@@ -15048,8 +15072,8 @@
         },
         "ro" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "If you've used a CGM before, you're likely familiar with target range as a wide range of values you'd like for your glucose notification alerts, such as 70-180 mg/dL or 90-200 mg/dL."
+            "state" : "translated",
+            "value" : "Dacă ați folosit anterior un senzor de glicemie, probabil sunteți familiarizat cu intervalul țintă ca o gamă largă de valori pe care le-ați dori pentru alertele de notificare, cum sunt 70-180 mg/dl sau 90-200 mg/dl."
           }
         },
         "ru" : {
@@ -17556,8 +17580,8 @@
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Maximum Basal Rate"
+            "state" : "translated",
+            "value" : "最大基础速率"
           }
         }
       }
@@ -17831,8 +17855,8 @@
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Maximum Bolus"
+            "state" : "translated",
+            "value" : "最大剂量"
           }
         }
       }
@@ -19709,7 +19733,7 @@
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Presetările suprascrierilor pot fi setate în secțiunea 'Configurare' din ecranul de setări."
+            "value" : "Presetările de suprascriere pot fi setate în secțiunea 'Configurare' din ecranul de setări."
           }
         },
         "ru" : {
@@ -19845,8 +19869,8 @@
         },
         "ro" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Overrides"
+            "state" : "translated",
+            "value" : "Suprascrieri"
           }
         },
         "ru" : {
@@ -22142,6 +22166,12 @@
             "value" : "Salva"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lagre"
+          }
+        },
         "nb-NO" : {
           "stringUnit" : {
             "state" : "translated",
@@ -22859,8 +22889,8 @@
         },
         "ro" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Save Glucose Safety Limit?"
+            "state" : "translated",
+            "value" : "Salvați limita de siguranță a glicemiei?"
           }
         },
         "ru" : {
@@ -25597,8 +25627,8 @@
         },
         "ro" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Tap to set"
+            "state" : "translated",
+            "value" : "Apăsați pentru a seta"
           }
         },
         "ru" : {
@@ -29677,6 +29707,12 @@
             "value" : "Sconosciuto"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ukjent"
+          }
+        },
         "nb-NO" : {
           "stringUnit" : {
             "state" : "translated",
@@ -31257,8 +31293,8 @@
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Workout Range is the glucose value or range of values you want %1$@ to target during activity. This range will be in effect when you activate the Workout Preset button."
+            "state" : "translated",
+            "value" : "“运动范围”是您希望 %1$@ 在活动期间达到的目标血糖值或目标范围。启用“运动预设”按钮后，该范围将生效。"
           }
         }
       }
@@ -32860,7 +32896,7 @@
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Factorul de sensibilitate la insulină (ISF) este scăderea glicemiei determinată de o unitate de insulină."
+            "value" : "Factorul de sensibilitate la insulină (FSI) este scăderea glicemiei determinată de o unitate de insulină."
           }
         },
         "ru" : {

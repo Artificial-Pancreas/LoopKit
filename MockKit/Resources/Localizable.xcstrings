@@ -58,6 +58,12 @@
             "value" : "Bolo"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bolus"
+          }
+        },
         "nb-NO" : {
           "stringUnit" : {
             "state" : "translated",
@@ -330,6 +336,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Insulina Sospesa"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Insulin pauset"
           }
         },
         "nb-NO" : {
@@ -638,8 +650,8 @@
         },
         "ro" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Pump Battery Dead"
+            "state" : "translated",
+            "value" : "Baterie epuizată pompă"
           }
         },
         "ru" : {
@@ -1289,6 +1301,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Basale temporanea"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Midlertidig basal"
           }
         },
         "nb-NO" : {
