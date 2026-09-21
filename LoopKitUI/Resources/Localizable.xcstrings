@@ -4995,6 +4995,18 @@
             "value" : "Aggiungi inserimento carboidrati"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "糖質の記入を追加"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Legg inn karbohydrater"
+          }
+        },
         "nb-NO" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6775,6 +6787,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Rapporto carboidrati"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Carb Ratios"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Karbohydratforhold"
           }
         },
         "nb-NO" : {
