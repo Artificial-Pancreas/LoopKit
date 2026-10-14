@@ -203,7 +203,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ kan niet communiceren met de simulator pomp sinds %@.\n\nZonder communicatie kan de app geen opdrachten meer versturen voor insulinetoediening of nauwkeurig weergeven van recente informatie over jouw actieve insuline of de insuline die is toegediend."
+            "value" : "%@ kan niet communiceren met de pompsimulator sinds %@.\n\nZonder communicatie kan de app geen opdrachten meer versturen voor insulinetoediening of nauwkeurige recente informatie weergeven over jouw actieve insuline of de insuline die is toegediend."
           }
         },
         "pl" : {
@@ -746,6 +746,12 @@
             "value" : "2"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "new",
@@ -849,6 +855,12 @@
         "nb-NO" : {
           "stringUnit" : {
             "state" : "new",
+            "value" : "5"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
             "value" : "5"
           }
         },
@@ -970,6 +982,12 @@
             "value" : "50+"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "50+"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "new",
@@ -1080,7 +1098,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Een software-update wordt aanbevolen om de %1$@ app te blijven gebruiken.\n\nGa naar %2$@ Instellingen > Software Update om de nieuwste versie te installeren."
+            "value" : "Een software-update wordt aanbevolen om de %1$@ app te blijven gebruiken. \n\nGa naar %2$@ Instellingen > Algemeen > Software-update om de nieuwste versie te installeren."
           }
         },
         "pl" : {
@@ -1892,6 +1910,12 @@
             "value" : "CGM simulator"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CGM-simulator"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "new",
@@ -2025,7 +2049,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wis laatste versie controle waarschuwingsdatum"
+            "value" : "Wis laatste versie controleer waarschuwingsdatum"
           }
         },
         "pl" : {
@@ -2155,7 +2179,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Comms herstellen"
+            "value" : "Comms herstel"
           }
         },
         "pl" : {
@@ -2422,7 +2446,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Service Verwijderen"
+            "value" : "Service verwijderen"
           }
         },
         "pl" : {
@@ -2532,6 +2556,12 @@
           }
         },
         "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apparaatgegevens"
+          }
+        },
+        "pl" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Apparaatdetails"
@@ -2647,7 +2677,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "OK"
+            "value" : "Voltooid"
           }
         },
         "pl" : {
@@ -3000,6 +3030,12 @@
             "value" : "Geschatte meting"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geschatte meting"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "new",
@@ -3109,7 +3145,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hervatten insulinelevering mislukt"
+            "value" : "Insulinetoediening hervatten mislukt"
           }
         },
         "pl" : {
@@ -3231,6 +3267,12 @@
           }
         },
         "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Onderbreken van insulinetoediening mislukt"
+          }
+        },
+        "pl" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Onderbreken van insuline toediening mislukt"
@@ -3372,6 +3414,12 @@
             "value" : "Hulp vragen met je CGM"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hulp bij je CGM"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "new",
@@ -3506,6 +3554,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hulp vragen met je pomp"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hulp bij je pomp"
           }
         },
         "pl" : {
@@ -3884,7 +3938,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Insuline\nopgeschort"
+            "value" : "Insuline\nonderbroken"
           }
         },
         "pl" : {
@@ -4118,6 +4172,12 @@
             "value" : "Resterende%@insuline"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Insuline%@over"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "new",
@@ -4227,7 +4287,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Laatste stand"
+            "value" : "Laatste meting"
           }
         },
         "pl" : {
@@ -4475,7 +4535,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mock Versie Check %@"
+            "value" : "Mock versie check %@"
           }
         },
         "pl" : {
@@ -4605,7 +4665,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Geen\nToediening"
+            "value" : "Geen\ntoediening"
           }
         },
         "pl" : {
@@ -4709,6 +4769,12 @@
           }
         },
         "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meldingsinstellingen"
+          }
+        },
+        "pl" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Instellingen voor meldingen"
@@ -4987,6 +5053,12 @@
             "value" : "Pomp vervalt in "
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pomp verloopt over "
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "new",
@@ -5097,7 +5169,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Herstel simulator"
+            "value" : "Simulator herstellen"
           }
         },
         "pl" : {
@@ -5342,6 +5414,12 @@
             "value" : "Geplande%@basaal"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geplande%@basaal"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "new",
@@ -5566,22 +5644,10 @@
             "value" : "Simulator instellingen"
           }
         },
-        "pl" : {
+        "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Simulator Settings"
-          }
-        },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Simulator Settings"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Simulator Settings"
+            "state" : "translated",
+            "value" : "Simulatorinstellingen"
           }
         },
         "ro" : {
@@ -6028,6 +6094,12 @@
             "value" : "Tijdelijke%@basaal"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tijdelijke%@basaal"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "new",
@@ -6425,15 +6497,9 @@
             "value" : "versionUpdate: %1$@\n\nbundleIdentifier: %2$@\n\ncurrentVersion: %3$@"
           }
         },
-        "pt" : {
+        "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "versionUpdate: %1$@\n\nbundleIdentifier: %2$@\n\ncurrentVersion: %3$@"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "versionUpdate: %1$@\n\nbundleIdentifier: %2$@\n\ncurrentVersion: %3$@"
           }
         },
@@ -6529,7 +6595,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Je %1$@-app is verouderd. Hij blijft werken, maar we raden aan om te updaten naar de nieuwste versie.\nGa naar %2$@ Instellingen > Software-update om dit te doen."
+            "value" : "Je %1$@ app is verouderd. De app blijft werken, maar we raden je aan om de app bij te werken naar de nieuwste versie. \n\nGa naar %2$@ Instellingen > Algemeen > Software-update om de update te voltooien."
           }
         },
         "pl" : {
