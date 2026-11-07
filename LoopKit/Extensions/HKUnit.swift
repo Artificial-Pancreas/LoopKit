@@ -10,27 +10,27 @@ import HealthKit
 
 
 extension HKUnit {
-    static let milligramsPerDeciliter: HKUnit = {
+    public static let milligramsPerDeciliter: HKUnit = {
         return HKUnit.gramUnit(with: .milli).unitDivided(by: .literUnit(with: .deci))
     }()
 
-    static let millimolesPerLiter: HKUnit = {
+    public static let millimolesPerLiter: HKUnit = {
         return HKUnit.moleUnit(with: .milli, molarMass: HKUnitMolarMassBloodGlucose).unitDivided(by: .liter())
     }()
 
-    static let milligramsPerDeciliterPerMinute: HKUnit = {
+    public static let milligramsPerDeciliterPerMinute: HKUnit = {
         return HKUnit.milligramsPerDeciliter.unitDivided(by: .minute())
     }()
 
-    static let millimolesPerLiterPerMinute: HKUnit = {
+    public static let millimolesPerLiterPerMinute: HKUnit = {
         return HKUnit.millimolesPerLiter.unitDivided(by: .minute())
     }()
 
-    static let internationalUnitsPerHour: HKUnit = {
+    public static let internationalUnitsPerHour: HKUnit = {
         return HKUnit.internationalUnit().unitDivided(by: .hour())
     }()
 
-    static let gramsPerUnit: HKUnit = {
+    public static let gramsPerUnit: HKUnit = {
         return HKUnit.gram().unitDivided(by: .internationalUnit())
     }()
     
@@ -56,6 +56,32 @@ extension HKUnit {
             return 1
         } else {
             return 1 / 25
+        }
+    }
+}
+
+// MARK: - LoopQuantity / LoopUnit
+
+/// LoopKit `next-dev` owns `LoopQuantity` and `LoopUnit` as its own value types (LoopKit/LoopKit#674),
+/// and the CGM kits written against it (G7SensorKit, LibreLoop) use those names. On this `dev`
+/// line glucose quantities are still `HKQuantity`/`HKUnit`, so the names are aliases, and the
+/// unit constants above are public for the same reason.
+public typealias LoopQuantity = HKQuantity
+public typealias LoopUnit = HKUnit
+
+public extension LoopUnit {
+    var localizedShortUnitString: String {
+        switch self {
+        case .millimolesPerLiter:
+            return LocalizedString("mmol/L", comment: "The short unit display string for millimoles per liter")
+        case .milligramsPerDeciliter:
+            return LocalizedString("mg/dL", comment: "The short unit display string for milligrams of glucose per decilter")
+        case .internationalUnit():
+            return LocalizedString("U", comment: "The short unit display string for international units of insulin")
+        case .gram():
+            return LocalizedString("g", comment: "The short unit display string for grams")
+        default:
+            return String(describing: self)
         }
     }
 }

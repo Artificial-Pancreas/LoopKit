@@ -24,12 +24,24 @@ public struct CGMManagerStatus: Equatable {
     // Return false if no sensor active, or in a state where no future data is expected without user intervention
     public var hasValidSensorSession: Bool
 
+    /// Return true if the sensor is warming up, otherwise false
+    public var inSensorWarmup: Bool
+
+    /// Return true if the cgm is inoperable (e.g., failure state, expired, etc.), otherwise false
+    public var isInoperable: Bool
+
     public var lastCommunicationDate: Date?
 
     public var device: HKDevice?
-    
-    public init(hasValidSensorSession: Bool, lastCommunicationDate: Date? = nil, device: HKDevice?) {
+
+    public init(hasValidSensorSession: Bool,
+                inSensorWarmup: Bool = false,
+                isInoperable: Bool = false,
+                lastCommunicationDate: Date? = nil,
+                device: HKDevice?) {
         self.hasValidSensorSession = hasValidSensorSession
+        self.inSensorWarmup = inSensorWarmup
+        self.isInoperable = isInoperable
         self.lastCommunicationDate = lastCommunicationDate
         self.device = device
     }
@@ -39,6 +51,8 @@ extension CGMManagerStatus: Codable {
     public init(from decoder: Decoder) throws {
         let container = try decoder.container(keyedBy: CodingKeys.self)
         self.hasValidSensorSession = try container.decode(Bool.self, forKey: .hasValidSensorSession)
+        self.inSensorWarmup = try container.decodeIfPresent(Bool.self, forKey: .inSensorWarmup) ?? false
+        self.isInoperable = try container.decodeIfPresent(Bool.self, forKey: .isInoperable) ?? false
         self.lastCommunicationDate = try container.decodeIfPresent(Date.self, forKey: .lastCommunicationDate)
         self.device = try container.decodeIfPresent(CodableDevice.self, forKey: .device)?.device
     }
@@ -46,12 +60,16 @@ extension CGMManagerStatus: Codable {
     public func encode(to encoder: Encoder) throws {
         var container = encoder.container(keyedBy: CodingKeys.self)
         try container.encode(hasValidSensorSession, forKey: .hasValidSensorSession)
+        try container.encode(inSensorWarmup, forKey: .inSensorWarmup)
+        try container.encode(isInoperable, forKey: .isInoperable)
         try container.encodeIfPresent(lastCommunicationDate, forKey: .lastCommunicationDate)
         try container.encodeIfPresent(device.map { CodableDevice($0) }, forKey: .device)
     }
 
     private enum CodingKeys: String, CodingKey {
         case hasValidSensorSession
+        case inSensorWarmup
+        case isInoperable
         case lastCommunicationDate
         case device
     }
@@ -102,6 +120,17 @@ public protocol CGMManagerDelegate: DeviceManagerDelegate, CGMManagerStatusObser
     /// - Parameter manager: The manager instance
     /// - Returns: The unique prefix for the credential store
     func credentialStoragePrefix(for manager: CGMManager) -> String
+
+    /// Whether the app's watch app can read this manager's sensor itself (LoopKit `next-dev`).
+    /// The host answers; a kit hides its "Read on Apple Watch" setting when it is false.
+    ///
+    /// - Parameter manager: The manager instance
+    /// - Returns: true if the app's watch app can read the sensor itself
+    func supportsWatchDirectRead(for manager: CGMManager) -> Bool
+}
+
+public extension CGMManagerDelegate {
+    func supportsWatchDirectRead(for manager: CGMManager) -> Bool { false }
 }
 
 
