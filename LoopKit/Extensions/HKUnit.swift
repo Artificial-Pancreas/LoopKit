@@ -26,6 +26,11 @@ extension HKUnit {
         return HKUnit.millimolesPerLiter.unitDivided(by: .minute())
     }()
 
+    /// `LoopUnit.internationalUnit` on `next-dev`; HealthKit only has the method.
+    public static let internationalUnit: HKUnit = {
+        return HKUnit.internationalUnit()
+    }()
+
     public static let internationalUnitsPerHour: HKUnit = {
         return HKUnit.internationalUnit().unitDivided(by: .hour())
     }()

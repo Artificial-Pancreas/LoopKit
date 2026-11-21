@@ -25,6 +25,10 @@ public struct DoseEntry: TimelineValue, Equatable {
     public let isMutable: Bool
     public let wasProgrammedByPumpUI: Bool
 
+    /// From LoopKit `next-dev`: the dosing decision a dose was enacted from. Nothing on this line sets
+    /// or reads it; it is here for pump managers written against `next-dev`.
+    public var decisionId: UUID?
+
     /// The scheduled basal rate during this dose entry
     public internal(set) var scheduledBasalRate: HKQuantity?
 
@@ -52,6 +56,12 @@ public struct DoseEntry: TimelineValue, Equatable {
         self.manuallyEntered = manuallyEntered
         self.isMutable = isMutable
         self.wasProgrammedByPumpUI = wasProgrammedByPumpUI
+    }
+
+    /// The `next-dev` initializer, where `decisionId` has no default.
+    public init(type: DoseType, startDate: Date, endDate: Date? = nil, value: Double, unit: DoseUnit, decisionId: UUID?, deliveredUnits: Double? = nil, description: String? = nil, syncIdentifier: String? = nil, scheduledBasalRate: HKQuantity? = nil, insulinType: InsulinType? = nil, automatic: Bool? = nil, manuallyEntered: Bool = false, isMutable: Bool = false, wasProgrammedByPumpUI: Bool = false) {
+        self.init(type: type, startDate: startDate, endDate: endDate, value: value, unit: unit, deliveredUnits: deliveredUnits, description: description, syncIdentifier: syncIdentifier, scheduledBasalRate: scheduledBasalRate, insulinType: insulinType, automatic: automatic, manuallyEntered: manuallyEntered, isMutable: isMutable, wasProgrammedByPumpUI: wasProgrammedByPumpUI)
+        self.decisionId = decisionId
     }
 }
 
@@ -179,6 +189,7 @@ extension DoseEntry: Codable {
         self.endDate = try container.decode(Date.self, forKey: .endDate)
         self.value = try container.decode(Double.self, forKey: .value)
         self.unit = try container.decode(DoseUnit.self, forKey: .unit)
+        self.decisionId = try container.decodeIfPresent(UUID.self, forKey: .decisionId)
         self.deliveredUnits = try container.decodeIfPresent(Double.self, forKey: .deliveredUnits)
         self.description = try container.decodeIfPresent(String.self, forKey: .description)
         self.syncIdentifier = try container.decodeIfPresent(String.self, forKey: .syncIdentifier)
@@ -200,6 +211,7 @@ extension DoseEntry: Codable {
         try container.encode(endDate, forKey: .endDate)
         try container.encode(value, forKey: .value)
         try container.encode(unit, forKey: .unit)
+        try container.encodeIfPresent(decisionId, forKey: .decisionId)
         try container.encodeIfPresent(deliveredUnits, forKey: .deliveredUnits)
         try container.encodeIfPresent(description, forKey: .description)
         try container.encodeIfPresent(syncIdentifier, forKey: .syncIdentifier)
@@ -226,6 +238,7 @@ extension DoseEntry: Codable {
         case endDate
         case value
         case unit
+        case decisionId
         case deliveredUnits
         case description
         case syncIdentifier
@@ -262,6 +275,7 @@ extension DoseEntry: RawRepresentable {
         self.unit = unit
         self.manuallyEntered = manuallyEntered
 
+        self.decisionId = (rawValue["decisionId"] as? String).flatMap { UUID(uuidString: $0) }
         self.deliveredUnits = rawValue["deliveredUnits"] as? Double
         self.description = rawValue["description"] as? String
         self.insulinType = (rawValue["insulinType"] as? InsulinType.RawValue).flatMap { InsulinType(rawValue: $0) }
@@ -284,6 +298,7 @@ extension DoseEntry: RawRepresentable {
             "wasProgrammedByPumpUI": wasProgrammedByPumpUI
         ]
 
+        rawValue["decisionId"] = decisionId?.uuidString
         rawValue["deliveredUnits"] = deliveredUnits
         rawValue["description"] = description
         rawValue["insulinType"] = insulinType?.rawValue

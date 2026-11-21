@@ -285,3 +285,17 @@ public extension PumpManager {
         }
     }
 }
+
+public extension PumpManagerDelegate {
+    /// The `next-dev` name for `pumpManagerWillDeactivate(_:)`, for pump managers written against that
+    /// line. Calls it on the manager's delegate queue, as `notifyDelegateOfDeactivation` does, and
+    /// returns once it has run.
+    func pumpManagerWantsDeletion(_ pumpManager: PumpManager) async {
+        await withCheckedContinuation { (continuation: CheckedContinuation<Void, Never>) in
+            pumpManager.delegateQueue.async {
+                self.pumpManagerWillDeactivate(pumpManager)
+                continuation.resume()
+            }
+        }
+    }
+}
