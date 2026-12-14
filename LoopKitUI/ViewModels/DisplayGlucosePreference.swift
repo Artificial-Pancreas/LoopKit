@@ -22,10 +22,14 @@ public class DisplayGlucosePreference: ObservableObject {
 
         self.unit = displayGlucoseUnit
         self.rateUnit = rateUnit
-        self.formatter = QuantityFormatter(for: displayGlucoseUnit)
-        self.minuteRateFormatter = QuantityFormatter(for: rateUnit)
-        self.formatter.numberFormatter.notANumberSymbol = "–"
-        self.minuteRateFormatter.numberFormatter.notANumberSymbol = "–"
+        self.formatter = Self.makeFormatter(for: displayGlucoseUnit)
+        self.minuteRateFormatter = Self.makeFormatter(for: rateUnit)
+    }
+
+    private static func makeFormatter(for unit: HKUnit) -> QuantityFormatter {
+        let formatter = QuantityFormatter(for: unit)
+        formatter.numberFormatter.notANumberSymbol = "–"
+        return formatter
     }
 
     /// Formats a glucose HKQuantity and unit as a localized string
@@ -52,7 +56,10 @@ public class DisplayGlucosePreference: ObservableObject {
 
 extension DisplayGlucosePreference: DisplayGlucoseUnitObserver {
     public func unitDidChange(to displayGlucoseUnit: HKUnit) {
+        let rateUnit = displayGlucoseUnit.unitDivided(by: .minute())
         self.unit = displayGlucoseUnit
-        self.formatter = QuantityFormatter(for: displayGlucoseUnit)
+        self.rateUnit = rateUnit
+        self.formatter = Self.makeFormatter(for: displayGlucoseUnit)
+        self.minuteRateFormatter = Self.makeFormatter(for: rateUnit)
     }
 }
